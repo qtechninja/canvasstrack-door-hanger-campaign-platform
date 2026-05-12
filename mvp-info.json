@@ -1,0 +1,19 @@
+{
+  "name": "CanvassTrack — Door Hanger Campaign Platform",
+  "slug": "canvasstrack-door-hanger-campaign-platform",
+  "created_at": "2026-05-12T02:40:25.630Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://canvasstrack-door-hanger-campaign-platform-web.onrender.com",
+    "backend_prod": "https://canvasstrack-door-hanger-campaign-platform-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
